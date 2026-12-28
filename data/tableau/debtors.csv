@@ -1,0 +1,79 @@
+municipality,code,fin_year,breakdown,item,total,days_0_30,days_31_60,days_61_90,days_91_120,days_121_150,days_151_180,days_181_365,over_1_year
+Greater Tzaneen,LIM333,2025,customer_group,Commercial,421765587,80511884,13271010,88149919,7912911,5418965,5250655,5122430,216127813
+Greater Tzaneen,LIM333,2025,customer_group,Households,921553961,70858733,18947226,17845005,16970206,16464223,15823287,15434495,749210786
+Greater Tzaneen,LIM333,2025,customer_group,Organs of State,98350494,9771312,3132396,2939067,2826235,2718816,2663588,2564516,71734564
+Greater Tzaneen,LIM333,2025,customer_group,Other,226776,43566,7993,7927,8103,6854,6606,9716,136011
+Greater Tzaneen,LIM333,2025,income_source,Interest on Arrear Debtor Accounts,0,0,0,0,0,0,0,0,0
+Greater Tzaneen,LIM333,2025,income_source,Other,36050292,1560713,694456,352932,293174,418886,410509,318357,32001265
+Greater Tzaneen,LIM333,2025,income_source,Receivables from Exchange Transactions - Property Rental Debtors,6703437,408478,104386,94498,91988,87822,85074,77932,5753259
+Greater Tzaneen,LIM333,2025,income_source,Receivables from Exchange Transactions - Waste Management,181435703,8852641,2984490,2858238,2820375,2747693,2728731,2725538,155717997
+Greater Tzaneen,LIM333,2025,income_source,Receivables from Exchange Transactions - Waste Water Management,38018989,1807746,590523,612626,555944,536277,549454,534518,32831901
+Greater Tzaneen,LIM333,2025,income_source,Receivables from Non-exchange Transactions - Property Rates,445205812,32816733,10440198,9845510,9585822,9319064,9164839,8967915,355065731
+Greater Tzaneen,LIM333,2025,income_source,"Recoverable unauthorised, irregular or fruitless and wasteful Expenditure",0,0,0,0,0,0,0,0,0
+Greater Tzaneen,LIM333,2025,income_source,Trade and Other Receivables from Exchange Transactions - Electricity,540637611,105351253,17465865,92228878,11499795,8744636,7821600,7909495,289616089
+Greater Tzaneen,LIM333,2025,income_source,Trade and Other Receivables from Exchange Transactions - Water,193844974,10387931,3078707,2949236,2870357,2754480,2983929,2597402,166222932
+Lephalale,LIM362,2025,customer_group,Commercial,26682130,4214002,1017167,799333,770163,1000942,582680,580915,17716928
+Lephalale,LIM362,2025,customer_group,Households,693943437,44228113,15387814,14092551,13368581,13948249,12833215,12933900,567151014
+Lephalale,LIM362,2025,customer_group,Organs of State,124885798,9691737,3548133,2926293,2708980,2715171,2632021,2817358,97846105
+Lephalale,LIM362,2025,customer_group,Other,2659172,289270,65137,95359,69349,67710,91782,76656,1903909
+Lephalale,LIM362,2025,income_source,Interest on Arrear Debtor Accounts,0,0,0,0,0,0,0,0,0
+Lephalale,LIM362,2025,income_source,Other,4907252,476863,75952,146447,82783,83914,123429,201370,3716494
+Lephalale,LIM362,2025,income_source,Receivables from Exchange Transactions - Property Rental Debtors,8034081,79007,39494,39494,39501,39499,39503,39503,7718080
+Lephalale,LIM362,2025,income_source,Receivables from Exchange Transactions - Waste Management,123954964,5413184,2228111,2080398,2040911,2031619,2002998,2103241,106054502
+Lephalale,LIM362,2025,income_source,Receivables from Exchange Transactions - Waste Water Management,105501098,6229805,2298994,2175359,2127422,2606433,2005237,1976591,86081257
+Lephalale,LIM362,2025,income_source,Receivables from Non-exchange Transactions - Property Rates,248031097,16926013,6436086,5971536,5691580,5512102,5482974,5429431,196581375
+Lephalale,LIM362,2025,income_source,"Recoverable unauthorised, irregular or fruitless and wasteful Expenditure",0,0,0,0,0,0,0,0,0
+Lephalale,LIM362,2025,income_source,Trade and Other Receivables from Exchange Transactions - Electricity,150139644,16684002,3957694,3257848,3017439,2794993,2495746,2558327,115373595
+Lephalale,LIM362,2025,income_source,Trade and Other Receivables from Exchange Transactions - Water,207602401,12614248,4981920,4242454,3917437,4663512,3989811,4100366,169092653
+Makhado,LIM344,2025,customer_group,Commercial,209392994,32813400,6588277,5259389,3994200,4785920,3115110,4380290,148456408
+Makhado,LIM344,2025,customer_group,Households,263267844,19740111,4810162,5732183,4587032,3990225,3548303,2479968,218379860
+Makhado,LIM344,2025,customer_group,Organs of State,86675540,13820494,2501082,1761835,2297461,1578261,1778180,1832435,61105792
+Makhado,LIM344,2025,customer_group,Other,0,0,0,0,0,0,0,0,0
+Makhado,LIM344,2025,income_source,Interest on Arrear Debtor Accounts,187530951,21284227,3457893,3493582,3455279,3403464,3353559,1001064,148081883
+Makhado,LIM344,2025,income_source,Other,1282086,0,0,0,0,0,0,0,1282086
+Makhado,LIM344,2025,income_source,Receivables from Exchange Transactions - Property Rental Debtors,0,0,0,0,0,0,0,0,0
+Makhado,LIM344,2025,income_source,Receivables from Exchange Transactions - Waste Management,37356876,1097431,555678,502047,477382,465398,461018,461335,33336587
+Makhado,LIM344,2025,income_source,Receivables from Exchange Transactions - Waste Water Management,0,0,0,0,0,0,0,0,0
+Makhado,LIM344,2025,income_source,Receivables from Non-exchange Transactions - Property Rates,190700980,12265689,3988419,3623022,3275151,3132981,3342967,2960853,158111898
+Makhado,LIM344,2025,income_source,"Recoverable unauthorised, irregular or fruitless and wasteful Expenditure",0,0,0,0,0,0,0,0,0
+Makhado,LIM344,2025,income_source,Trade and Other Receivables from Exchange Transactions - Electricity,142465485,31726658,5897531,5134756,3670881,3352563,1284049,4269441,87129606
+Makhado,LIM344,2025,income_source,Trade and Other Receivables from Exchange Transactions - Water,0,0,0,0,0,0,0,0,0
+Mogalakwena,LIM367,2025,customer_group,Commercial,130478229,23527382,8749995,4165729,4540791,5136525,2518714,2761484,79077609
+Mogalakwena,LIM367,2025,customer_group,Households,1416883116,72364650,38928366,30684512,31839160,52722057,27750172,21113988,1141480211
+Mogalakwena,LIM367,2025,customer_group,Organs of State,157138248,6257116,3478503,3640016,2291582,26913714,2346179,1885199,110325939
+Mogalakwena,LIM367,2025,customer_group,Other,0,0,0,0,0,0,0,0,0
+Mogalakwena,LIM367,2025,income_source,Interest on Arrear Debtor Accounts,440559916,7495591,7467696,7288696,7102086,16765795,6605694,6483245,381351113
+Mogalakwena,LIM367,2025,income_source,Other,449366,115177,20229,29427,51178,12715,15611,34596,170433
+Mogalakwena,LIM367,2025,income_source,Receivables from Exchange Transactions - Property Rental Debtors,48649,17617,4091,2675,2451,2523,2473,2471,14348
+Mogalakwena,LIM367,2025,income_source,Receivables from Exchange Transactions - Waste Management,108413049,2389474,1931598,1607102,1481407,2611613,1380293,1335123,95676439
+Mogalakwena,LIM367,2025,income_source,Receivables from Exchange Transactions - Waste Water Management,79601387,1954643,1370435,1132615,1063401,5626616,938238,862270,66653169
+Mogalakwena,LIM367,2025,income_source,Receivables from Non-exchange Transactions - Property Rates,256834717,11169079,5665276,4413726,3855871,8576984,3376620,1236080,218541081
+Mogalakwena,LIM367,2025,income_source,"Recoverable unauthorised, irregular or fruitless and wasteful Expenditure",0,0,0,0,0,0,0,0,0
+Mogalakwena,LIM367,2025,income_source,Trade and Other Receivables from Exchange Transactions - Electricity,169479070,33244420,14498720,7904774,7110477,23249029,4042003,4424883,75004764
+Mogalakwena,LIM367,2025,income_source,Trade and Other Receivables from Exchange Transactions - Water,649113439,45763147,20198819,16111242,18004662,27927021,16254133,11382003,493472412
+Polokwane,LIM354,2025,customer_group,Commercial,421630335,97961653,25044612,11404752,10047364,10330497,8817910,6815460,251208087
+Polokwane,LIM354,2025,customer_group,Households,1351024759,96978227,46304026,35074251,31095486,30291365,29114620,27013797,1055152987
+Polokwane,LIM354,2025,customer_group,Organs of State,326974388,29047208,11211663,8405332,7610872,7478227,7195713,6838844,249186529
+Polokwane,LIM354,2025,customer_group,Other,0,0,0,0,0,0,0,0,0
+Polokwane,LIM354,2025,income_source,Interest on Arrear Debtor Accounts,501747539,12861170,12455247,12127186,11898638,11679094,11502165,11297478,417926561
+Polokwane,LIM354,2025,income_source,Other,127610434,3316899,3756964,3064895,2774433,2615572,2808040,3546914,105726717
+Polokwane,LIM354,2025,income_source,Receivables from Exchange Transactions - Property Rental Debtors,102827,0,0,0,0,0,0,0,102827
+Polokwane,LIM354,2025,income_source,Receivables from Exchange Transactions - Waste Management,177199744,16630399,7072255,5323249,4746323,4347223,4135831,2978607,131965857
+Polokwane,LIM354,2025,income_source,Receivables from Exchange Transactions - Waste Water Management,154090719,20679028,7483899,6253571,5561514,4270270,4043483,2177094,103621860
+Polokwane,LIM354,2025,income_source,Receivables from Non-exchange Transactions - Property Rates,551080681,55943598,21359707,14684122,12895747,11996995,11282436,11106991,411811085
+Polokwane,LIM354,2025,income_source,"Recoverable unauthorised, irregular or fruitless and wasteful Expenditure",0,0,0,0,0,0,0,0,0
+Polokwane,LIM354,2025,income_source,Trade and Other Receivables from Exchange Transactions - Electricity,267670127,88134486,21460145,7438662,5846314,7711815,6809984,5287020,124981701
+Polokwane,LIM354,2025,income_source,Trade and Other Receivables from Exchange Transactions - Water,320127411,26421508,8972084,5992650,5030753,5479120,4546304,4273997,259410995
+Thulamela,LIM343,2025,customer_group,Commercial,137978901,4552503,2790586,2355337,2302541,2224028,2217481,2208250,119328175
+Thulamela,LIM343,2025,customer_group,Households,412110760,5893877,6054160,5474857,5424486,5337948,5274182,5582298,373068952
+Thulamela,LIM343,2025,customer_group,Organs of State,140687581,4081296,3038363,2689795,2382722,2354683,2337233,2401836,121401653
+Thulamela,LIM343,2025,customer_group,Other,0,0,0,0,0,0,0,0,0
+Thulamela,LIM343,2025,income_source,Interest on Arrear Debtor Accounts,158755843,2873043,2818704,2780395,2743367,2704365,2665194,2614147,139556628
+Thulamela,LIM343,2025,income_source,Other,19551360,659999,136822,97481,132313,84486,54114,46391,18339754
+Thulamela,LIM343,2025,income_source,Receivables from Exchange Transactions - Property Rental Debtors,33315011,0,0,0,0,0,0,93990,33221021
+Thulamela,LIM343,2025,income_source,Receivables from Exchange Transactions - Waste Management,143037834,2567561,2237895,2133222,2094125,2064718,2048999,2013669,127877645
+Thulamela,LIM343,2025,income_source,Receivables from Exchange Transactions - Waste Water Management,0,0,0,0,0,0,0,0,0
+Thulamela,LIM343,2025,income_source,Receivables from Non-exchange Transactions - Property Rates,336114895,8427073,6689688,5508891,5139944,5063090,5060589,5424187,294801433
+Thulamela,LIM343,2025,income_source,"Recoverable unauthorised, irregular or fruitless and wasteful Expenditure",0,0,0,0,0,0,0,0,0
+Thulamela,LIM343,2025,income_source,Trade and Other Receivables from Exchange Transactions - Electricity,0,0,0,0,0,0,0,0,0
+Thulamela,LIM343,2025,income_source,Trade and Other Receivables from Exchange Transactions - Water,2299,0,0,0,0,0,0,0,2299

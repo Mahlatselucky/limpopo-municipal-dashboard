@@ -23,7 +23,7 @@ National Treasury, Municipal Money: https://municipaldata.treasury.gov.za
 
 ## Tools
 
-Python, pandas and Git
+Python, pandas, MySQL and Git
 
 ## How to run
 
