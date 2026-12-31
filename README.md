@@ -1,5 +1,7 @@
 # Limpopo Municipal Finance Dashboard
 
+[View the chart on Tableau Public](https://public.tableau.com/app/profile/mahlatse.mphelo/viz/LimpopoMunicipalFinanceDashboard/ShareofdebtoverayearoldinsixLimpopomunicipalities2025)
+
 I compared Polokwane with five other Limpopo municipalities on money owed
 to them, audit outcomes and spending problems.
 
