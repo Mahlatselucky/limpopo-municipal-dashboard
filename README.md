@@ -1,6 +1,6 @@
 # Limpopo Municipal Finance Dashboard
 
-[View the chart on Tableau Public](https://public.tableau.com/app/profile/mahlatse.mphelo/viz/LimpopoMunicipalFinanceDashboard/ShareofdebtoverayearoldinsixLimpopomunicipalities2025)
+[View the dashboard on Tableau Public](https://public.tableau.com/app/profile/mahlatse.mphelo/viz/LimpopoMunicipalFinanceDashboard/Dashboard1)
 
 I compared Polokwane with five other Limpopo municipalities on money owed
 to them, audit outcomes and spending problems.
@@ -25,12 +25,14 @@ National Treasury, Municipal Money: https://municipaldata.treasury.gov.za
 
 ## Tools
 
-Python, pandas, MySQL and Git
+Python, pandas, MySQL, Tableau Public and Git
 
 ## How to run
 
-    pip install pandas
+    pip install pandas mysql-connector-python
     python fetch_debtors.py
     python clean_debtors.py
     python fetch_audits.py
     python fetch_spending.py
+    python load_mysql.py
+    python export_tableau.py
